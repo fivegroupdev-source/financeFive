@@ -1,0 +1,1 @@
+ALTER TABLE public.fixed_income_investments ADD COLUMN linked_to text NULL;

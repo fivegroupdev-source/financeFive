@@ -1,0 +1,1 @@
+GRANT EXECUTE ON FUNCTION public.get_quiz_questions(text) TO authenticated;

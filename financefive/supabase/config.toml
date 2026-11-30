@@ -1,0 +1,8 @@
+project_id = "ukaentmnuqmfjyykbxxm"
+
+[functions.mercadopago-webhook]
+verify_jwt = false
+
+
+[functions.asaas-webhook]
+verify_jwt = false

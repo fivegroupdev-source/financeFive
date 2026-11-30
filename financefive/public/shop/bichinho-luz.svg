@@ -1,0 +1,27 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 252) rotate(90) scale(132)">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </radialGradient>
+    <radialGradient id="aura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) rotate(90) scale(190)">
+      <stop stop-color="#FFF9DB" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFF9DB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#F8FBFF"/>
+  <circle cx="256" cy="256" r="190" fill="url(#aura)"/>
+  <path d="M256 118C326 118 384 174 384 244C384 312 326 380 256 380C186 380 128 312 128 244C128 174 186 118 256 118Z" fill="url(#core)"/>
+  <path d="M208 264C224 278 238 285 256 285C274 285 288 278 304 264" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="224" cy="226" r="16" fill="#123A5E"/>
+  <circle cx="288" cy="226" r="16" fill="#123A5E"/>
+  <circle cx="218" cy="220" r="6" fill="#FFFFFF"/>
+  <circle cx="282" cy="220" r="6" fill="#FFFFFF"/>
+  <path d="M256 380V430" stroke="#F59E0B" stroke-width="14" stroke-linecap="round"/>
+  <path d="M256 182C244 164 228 154 212 150" stroke="#F59E0B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M256 182C268 164 284 154 300 150" stroke="#F59E0B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M176 228C156 214 144 198 138 180" stroke="#F59E0B" stroke-width="10" stroke-linecap="round"/>
+  <path d="M336 228C356 214 368 198 374 180" stroke="#F59E0B" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="28" fill="#FFFFFF" opacity="0.42"/>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "name": "Future Family",
+  "short_name": "Future Family",
+  "description": "Educação financeira gamificada para toda a família.",
+  "start_url": "/login?source=pwa",
+  "scope": "/",
+  "id": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1a1a4e",
+  "theme_color": "#1a1a4e",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

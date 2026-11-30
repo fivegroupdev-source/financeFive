@@ -1,0 +1,2 @@
+UPDATE public.user_roles SET role='responsible' WHERE user_id='39d273a2-8a34-41ae-b850-b1ddd72b4055';
+UPDATE public.profiles SET full_name='Nelson Aguiar', date_of_birth='1980-01-01' WHERE user_id='39d273a2-8a34-41ae-b850-b1ddd72b4055';

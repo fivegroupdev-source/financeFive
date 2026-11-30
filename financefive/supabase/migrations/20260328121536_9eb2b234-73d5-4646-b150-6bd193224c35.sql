@@ -1,0 +1,1 @@
+ALTER TABLE public.transactions ADD COLUMN option_investment_id uuid REFERENCES public.options_investments(id) ON DELETE CASCADE;

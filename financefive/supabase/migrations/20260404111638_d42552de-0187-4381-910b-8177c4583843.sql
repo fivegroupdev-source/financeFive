@@ -1,0 +1,1 @@
+ALTER TABLE public.avatars ADD COLUMN min_goals_achieved integer DEFAULT NULL;

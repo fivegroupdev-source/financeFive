@@ -1,0 +1,29 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="shirtBody" x1="122" y1="108" x2="390" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5BB7FF"/>
+      <stop offset="0.52" stop-color="#1F56B8"/>
+      <stop offset="1" stop-color="#0F2A5F"/>
+    </linearGradient>
+    <linearGradient id="visor" x1="188" y1="168" x2="324" y2="268" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF7FF"/>
+      <stop offset="1" stop-color="#9ED6FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="#F4F8FF"/>
+  <path d="M150 124L114 158L150 210L174 188L194 236L318 236L338 188L362 210L398 158L362 124L322 148C304 158 281 168 256 168C231 168 208 158 190 148L150 124Z" fill="#D7E6FF"/>
+  <path d="M132 186L166 156L197 180C216 193 235 199 256 199C277 199 296 193 315 180L346 156L380 186L354 255V372C354 387 342 399 327 399H185C170 399 158 387 158 372V255L132 186Z" fill="url(#shirtBody)"/>
+  <path d="M210 202C214 223 232 239 256 239C280 239 298 223 302 202" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round"/>
+  <path d="M238 222H274" stroke="#D8F1FF" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="256" cy="278" r="36" fill="url(#visor)" stroke="#FFFFFF" stroke-width="10"/>
+  <circle cx="244" cy="268" r="8" fill="#FFFFFF" opacity="0.8"/>
+  <path d="M186 304C204 292 225 285 256 285C287 285 308 292 326 304" stroke="#D8F1FF" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="192" cy="336" r="14" fill="#EAF7FF"/>
+  <circle cx="320" cy="336" r="14" fill="#EAF7FF"/>
+  <path d="M192 336L174 382" stroke="#D8F1FF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M320 336L338 382" stroke="#D8F1FF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M226 356H286" stroke="#D8F1FF" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="170" cy="144" r="10" fill="#FFE28A"/>
+  <circle cx="346" cy="144" r="10" fill="#FFE28A"/>
+  <circle cx="254" cy="116" r="7" fill="#FFFFFF"/>
+</svg>

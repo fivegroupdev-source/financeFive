@@ -1,0 +1,1 @@
+ALTER TABLE public.dependents ADD COLUMN user_id uuid UNIQUE;

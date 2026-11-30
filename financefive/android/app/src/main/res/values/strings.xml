@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Finance Five</string>
+    <string name="title_activity_main">Finance Five</string>
+    <string name="package_name">com.financefive.app</string>
+    <string name="custom_url_scheme">com.financefive.app</string>
+</resources>

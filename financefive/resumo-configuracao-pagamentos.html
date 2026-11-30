@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Resumo da configuração de pagamentos</title>
+<style>
+  @page { size: A4; margin: 22mm 18mm; }
+  body { font-family: Arial, sans-serif; color: #172033; line-height: 1.5; font-size: 11pt; }
+  h1 { color: #173f8a; font-size: 24pt; margin: 0 0 6px; }
+  h2 { color: #173f8a; font-size: 15pt; border-bottom: 1px solid #d8e0ef; padding-bottom: 4px; margin-top: 22px; }
+  h3 { color: #2458a6; font-size: 12pt; margin-bottom: 3px; }
+  .subtitle { color: #5c6f95; margin-top: 0; }
+  .box { background: #f3f7ff; border-left: 4px solid #2458a6; padding: 10px 13px; margin: 12px 0; }
+  code { font-family: Consolas, monospace; background: #f1f3f6; padding: 1px 4px; }
+  pre { background: #f1f3f6; padding: 10px; white-space: pre-wrap; font-size: 9pt; border-radius: 4px; }
+  li { margin: 4px 0; }
+  .warning { background: #fff8e6; border-left-color: #c48700; }
+  .footer { color: #71809b; font-size: 9pt; margin-top: 28px; border-top: 1px solid #d8e0ef; padding-top: 8px; }
+</style>
+</head>
+<body>
+<h1>Resumo da configuração de pagamentos</h1>
+<p class="subtitle">Projeto FutureFamily / Open Insights</p>
+
+<h2>1. Valores dos planos</h2>
+<ul>
+  <li><strong>Individual:</strong> R$ 25,90 por mês.</li>
+  <li><strong>Individual anual exibido:</strong> R$ 252,90 por ano.</li>
+  <li><strong>Família:</strong> R$ 44,90 por mês.</li>
+  <li><strong>Família anual exibido:</strong> R$ 538,80 por ano.</li>
+</ul>
+<p>Os valores foram atualizados no card de planos e na seleção inicial do cadastro.</p>
+
+<h2>2. Problema identificado</h2>
+<p>O checkout anterior usava uma preferência de pagamento avulso do Mercado Pago. Isso não criava uma assinatura recorrente. Por esse motivo, não havia uma assinatura ativa para renovar automaticamente.</p>
+
+<h2>3. Implementação realizada</h2>
+<ul>
+  <li>O checkout foi alterado para criar uma pré-aprovação recorrente mensal no Mercado Pago usando <code>/preapproval</code>.</li>
+  <li>O campo <code>auto_recurring</code> foi configurado para cobrança mensal.</li>
+  <li>O webhook <code>mercadopago-webhook</code> consulta a assinatura e sincroniza seu status.</li>
+  <li>Estados <code>authorized</code>, <code>active</code> e <code>trialing</code> são considerados ativos.</li>
+  <li>Estados como <code>paused</code>, <code>cancelled</code> e <code>expired</code> deixam de liberar o plano pago e retornam o perfil para Free.</li>
+  <li>O hook de acesso premium passou a consultar <code>subscription_status</code>.</li>
+  <li>Foi criada a migration da tabela <code>subscriptions</code>.</li>
+</ul>
+
+<h2>4. Deploy realizado</h2>
+<p>As três Edge Functions foram publicadas no projeto Supabase:</p>
+<ul>
+  <li><code>register-paid-checkout</code></li>
+  <li><code>create-checkout-session</code></li>
+  <li><code>mercadopago-webhook</code></li>
+</ul>
+<p>O build do frontend foi executado com sucesso.</p>
+
+<h2>5. Configuração do token</h2>
+<p>O código usa o secret do Supabase chamado:</p>
+<pre>MERCADOPAGO_ACCESS_TOKEN</pre>
+<p>Para compras reais, esse secret deve conter um Access Token de produção do Mercado Pago, normalmente iniciado por <code>APP_USR-</code>. O token não deve ser colocado no frontend, no HTML ou em mensagens.</p>
+
+<h2>6. Migration e histórico</h2>
+<p>O banco já possuía estruturas antigas, mas o histórico remoto de migrations estava vazio. Por isso o Supabase tentou executar novamente a migration inicial e encontrou o erro de tipo <code>app_role</code> já existente.</p>
+<p>O procedimento usado foi marcar as migrations antigas como aplicadas e executar a nova migration de subscriptions com:</p>
+<pre>supabase db push --linked</pre>
+
+<h2>7. Webhook do Mercado Pago</h2>
+<p>URL configurada no painel do Mercado Pago:</p>
+<pre>https://ukaentmnuqmfjyykbxxm.supabase.co/functions/v1/mercadopago-webhook</pre>
+<p>É necessário habilitar notificações de pagamentos e assinaturas/preapprovals na aplicação de produção.</p>
+
+<h2>8. Teste final recomendado</h2>
+<ol>
+  <li>Usar um cartão real e um e-mail diferente do e-mail da conta vendedora.</li>
+  <li>Escolher um plano pago e concluir o checkout.</li>
+  <li>Confirmar no Mercado Pago que a assinatura aparece como recorrente e autorizada.</li>
+  <li>Verificar no Supabase se <code>subscriptions</code> recebeu o registro.</li>
+  <li>Confirmar que o perfil ficou com o plano pago e status ativo.</li>
+</ol>
+
+<div class="box warning"><strong>Atenção:</strong> assinaturas antigas criadas como pagamentos únicos não se tornam recorrentes automaticamente. O cliente precisa iniciar um novo checkout depois da publicação.</div>
+
+<p class="footer">Documento gerado em 14/09/2026. Nenhum token ou segredo foi incluído.</p>
+</body>
+</html>

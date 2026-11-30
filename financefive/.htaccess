@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Serve arquivos e pastas reais normalmente.
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Permite que o React Router resolva as rotas do aplicativo.
+RewriteRule ^ index.html [L]

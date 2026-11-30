@@ -1,0 +1,40 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="nebula1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(182 160) rotate(90) scale(240)">
+      <stop stop-color="#7C3AED"/>
+      <stop offset="0.45" stop-color="#1F56B8"/>
+      <stop offset="1" stop-color="#071A3D"/>
+    </radialGradient>
+    <radialGradient id="nebula2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(344 318) rotate(90) scale(180)">
+      <stop stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="horizon" x1="96" y1="372" x2="416" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F2A5F"/>
+      <stop offset="1" stop-color="#040B1A"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#nebula1)"/>
+  <circle cx="142" cy="118" r="72" fill="#22D3EE" opacity="0.18"/>
+  <circle cx="378" cy="156" r="96" fill="#F59E0B" opacity="0.12"/>
+  <circle cx="298" cy="300" r="120" fill="url(#nebula2)"/>
+  <path d="M0 392C92 356 184 354 256 378C336 404 416 408 512 380V512H0V392Z" fill="url(#horizon)"/>
+  <g fill="#FFFFFF" opacity="0.9">
+    <circle cx="78" cy="82" r="3"/>
+    <circle cx="122" cy="196" r="2.5"/>
+    <circle cx="196" cy="112" r="2.5"/>
+    <circle cx="246" cy="74" r="3.5"/>
+    <circle cx="388" cy="92" r="2.8"/>
+    <circle cx="428" cy="196" r="3"/>
+    <circle cx="344" cy="248" r="2.5"/>
+    <circle cx="92" cy="280" r="2.5"/>
+    <circle cx="406" cy="332" r="3"/>
+    <circle cx="246" cy="214" r="4"/>
+  </g>
+  <g stroke="#FDE68A" stroke-width="2" opacity="0.8">
+    <path d="M274 118L276 130"/>
+    <path d="M268 124L280 126"/>
+    <path d="M122 314L124 326"/>
+    <path d="M116 320L128 322"/>
+  </g>
+</svg>
