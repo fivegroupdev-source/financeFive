@@ -18,27 +18,24 @@ const PrivacyPolicy = () => (
         Política de Privacidade
       </h1>
       <p className="text-sm text-muted-foreground mb-12">
-        Última atualização: 30 de setembro de 2026
+        Última atualização: 16 de dezembro de 2026
       </p>
 
       <Section title="1. Quem somos">
         <p>
           O Finance Five é um aplicativo de educação financeira gamificada para famílias, operado
-          por{" "}
-          <span className="font-medium text-foreground">
-            [PREENCHER: razão social / nome do responsável e CNPJ ou CPF]
-          </span>
-          . Esta política explica quais dados coletamos, por quê, e quais direitos você tem sobre
-          eles, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018 — LGPD).
+          por <span className="font-medium text-foreground">Nelson Oliveira</span>. Esta política
+          explica quais dados coletamos, por quê, e quais direitos você tem sobre eles, conforme a
+          Lei Geral de Proteção de Dados (Lei 13.709/2018 — LGPD).
         </p>
       </Section>
 
       <Section title="2. Quais dados coletamos">
         <ul className="list-disc pl-5 space-y-2">
           <li>
-            <span className="font-medium text-foreground">Dados de cadastro:</span> nome, e-mail e
-            senha (a senha nunca fica acessível a nós — é armazenada de forma criptografada pelo
-            provedor de autenticação).
+            <span className="font-medium text-foreground">Dados de cadastro:</span> nome, e-mail,
+            data de nascimento e senha (a senha nunca fica acessível a nós — é armazenada de forma
+            criptografada pelo provedor de autenticação).
           </li>
           <li>
             <span className="font-medium text-foreground">Dados de uso do aplicativo:</span>{" "}
@@ -52,9 +49,10 @@ const PrivacyPolicy = () => (
             dígitos, para referência — nunca o número completo, nem o código de segurança (CVV).
           </li>
           <li>
-            <span className="font-medium text-foreground">Dados de dependentes:</span> quando um
-            responsável cadastra um dependente (ex.: filho/filha) para usar o app, os dados
-            inseridos são de responsabilidade e consentimento do responsável legal.
+            <span className="font-medium text-foreground">Dados de dependentes:</span> a conta
+            principal é só para maiores de 18 anos. Menores usam o app como dependentes,
+            cadastrados pelo responsável legal, que consente com o uso dos dados. Eles são usados
+            apenas para o funcionamento do app.
           </li>
         </ul>
       </Section>
@@ -81,10 +79,15 @@ const PrivacyPolicy = () => (
             <span className="font-medium text-foreground">Asaas</span> — processa os pagamentos de
             assinatura;
           </li>
+          <li>
+            <span className="font-medium text-foreground">Vercel</span> — hospeda o aplicativo na
+            web.
+          </li>
         </ul>
         <p>
           Esses parceiros só recebem o necessário para prestar o serviço, e têm suas próprias
-          políticas de privacidade e segurança.
+          políticas de privacidade e segurança. Alguns podem armazenar dados fora do Brasil,
+          observadas as garantias da LGPD.
         </p>
       </Section>
 
@@ -93,7 +96,8 @@ const PrivacyPolicy = () => (
           Guardamos seus dados enquanto sua conta existir. Dados de transações de pagamento podem
           ser mantidos por mais tempo quando exigido por obrigação legal ou fiscal. Se você excluir
           sua conta, seus dados de uso são removidos, respeitando os prazos de retenção legalmente
-          exigidos para dados financeiros.
+          exigidos para dados financeiros. Para pedir a exclusão, envie um e-mail para
+          ne.aguiar@gmail.com.
         </p>
       </Section>
 
@@ -108,10 +112,7 @@ const PrivacyPolicy = () => (
         </ul>
         <p>
           Para exercer qualquer um desses direitos, entre em contato pelo e-mail{" "}
-          <span className="font-medium text-foreground">
-            [PREENCHER: e-mail de contato/DPO]
-          </span>
-          .
+          <span className="font-medium text-foreground">ne.aguiar@gmail.com</span>.
         </p>
       </Section>
 
@@ -127,8 +128,8 @@ const PrivacyPolicy = () => (
       <Section title="8. Armazenamento local no seu dispositivo">
         <p>
           O aplicativo guarda, no seu navegador, pequenas informações técnicas para o
-          funcionamento (por exemplo, para lembrar qual aba você estava vendo). Isso não inclui
-          dados sensíveis nem é compartilhado com terceiros.
+          funcionamento (por exemplo, para manter você conectado ou lembrar qual aba você estava
+          vendo). Essas informações não são usadas para publicidade.
         </p>
       </Section>
 
@@ -142,10 +143,7 @@ const PrivacyPolicy = () => (
       <Section title="10. Contato">
         <p>
           Dúvidas sobre esta política ou sobre seus dados? Fale com a gente pelo e-mail{" "}
-          <span className="font-medium text-foreground">
-            [PREENCHER: e-mail de contato]
-          </span>
-          .
+          <span className="font-medium text-foreground">ne.aguiar@gmail.com</span>.
         </p>
       </Section>
     </div>
